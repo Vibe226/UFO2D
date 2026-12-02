@@ -1,0 +1,8 @@
+******************multiLinesFile.txt*******************
+The University of Missouri-St. Louis (UMSL) stands as a beacon of higher education excellence, 
+offering a dynamic and diverse academic environment that enriches the lives of its students and the broader community. 
+Aaa also for sorting. 
+Located in the vibrant city of St. Louis, UMSL is renowned for its commitment to accessible education 
+and its role as a catalyst for positive change in the region. 
+With a history dating back to 1963, the university has  evolved into a thriving hub of innovation, research, and learning.
+Bbb is also for sorting.

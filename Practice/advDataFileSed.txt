@@ -1,0 +1,55 @@
+=================================advDataFileSed.txt========================
+START
+Module: authentication
+Status: error
+Message: failed to load module
+Action: fix applied
+END
+
+UserID: 101
+Name: Alice
+Login: 2025-08-28 08:32
+Status: success
+
+UserID: 102
+Name: Bob
+Login: 2025-08-28 09:15
+Status: failed
+Reason: password mismatch
+
+TASK-001
+Description: data backup
+Assigned: user1
+Result: success
+
+TASK-002
+Description: update security patch
+Assigned: user2
+Result: error
+FollowUp: retry required
+
+foo bar baz
+hello foo world
+test line 123
+
+A
+B
+C
+D
+E
+F
+
+Notes:
+- Check system logs
+- Verify user sessions
+- Apply pending patches
+
+ERROR_LOG
+Type: critical
+Code: 503
+Message: Service unavailable
+
+INFO_LOG
+Type: info
+Code: 200
+Message: Operation successful

@@ -1,0 +1,13 @@
+******************simpleText.txt**********************
+This is the simple plain text file for tc commands.
+We will do different types of examples here.
+Our main objective is to know the how tr commands works.
+simply the best.It's not a problem. I'd love to hear from your side.
+ID:123455   FF:EWRWE23423  DD:43543
+FID:45645_w232_asd235436
+ID:12432,234,sfsdf,qwrwe,qwwr2
+4234-124-12-12241-2343543
+96786-425-986-2423MN- SFSGD-234
+HHHSD,NWJY,DAJAD 235 SFWWEN24235 2323
+HJK jsas GDAH DDGGG WEUDN sss hhh kkk lll
+aaaa fff ggg rrrrqwe rrtr asccbbb nnnn dddd
